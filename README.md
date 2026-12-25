@@ -1,9 +1,8 @@
-- 👋 Hi, I’m @AyahAlshdefat
+- 👋 Hi, I’m @AyahAlSalem
 - 👀 I’m interested in DataScience and Artificial intelligence
 - 📫 How to reach me from email: ayahshdefat377@gmail.com
 
 
 <!---
-AyahAlshdefat/AyahAlshdefat is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
+AyahAlSalem/AyahAlSalem 
 --->
